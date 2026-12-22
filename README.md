@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-claude-code/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-90-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-91-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-claude-code?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-claude-code)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/claude-code/](https://buttercannfly.github.io/awesome/claude-code/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **90** live-verified entries · **89** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **91** live-verified entries · **90** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -74,6 +74,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 
 ## 🆕 Recently Added
 
+- [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos. — `★6.5k` · `JavaScript` · `MIT` · `#claude-code` `#desktop` `#local-first` · `2026-12-22`
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `#ai-gateway` `#anthropic` `#openai` · `2026-12-22`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#claude-code` `#skill-md` `#mcp` · `2026-12-21`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#skill-md` · `2026-12-21`
@@ -90,7 +91,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 | `hooks-commands` | Hooks, Slash Commands &amp; Automation | 6 |
 | `plugins-mcp` | Plugins &amp; MCP Integrations | 11 |
 | `claudemd-templates` | CLAUDE.md, Rules &amp; Prompts | 3 |
-| `statuslines-ui` | Statuslines, GUIs &amp; Companion Apps | 3 |
+| `statuslines-ui` | Statuslines, GUIs &amp; Companion Apps | 4 |
 | `workflows-guides` | Workflows, Harnesses &amp; Guides | 2 |
 | `other` | Other Claude Code Resources | 8 |
 
@@ -103,7 +104,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [Hooks, Slash Commands & Automation](#hooks-slash-commands-automation) (6)
 - [Plugins & MCP Integrations](#plugins-mcp-integrations) (11)
 - [CLAUDE.md, Rules & Prompts](#claudemd-rules-prompts) (3)
-- [Statuslines, GUIs & Companion Apps](#statuslines-guis-companion-apps) (3)
+- [Statuslines, GUIs & Companion Apps](#statuslines-guis-companion-apps) (4)
 - [Workflows, Harnesses & Guides](#workflows-harnesses-guides) (2)
 - [Other Claude Code Resources](#other-claude-code-resources) (8)
 
@@ -210,6 +211,7 @@ gh issue create --repo buttercannfly/awesome-claude-code \
 - [magpie](https://github.com/yetone/magpie) — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. — `★50.9k` · `Go` · `MIT` · `#ai-agents` `#chatgpt` `#claude`
 - [cmux](https://github.com/manaflow-ai/cmux) — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. — `★29.3k` · `Swift` · `#amp` `#claude-code` `#cli`
 - [onlook](https://github.com/onlook-dev/onlook) — The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual... — `★28.4k` · `TypeScript` · `Apache-2.0` · `#ai` `#astryx` `#claude-code`
+- [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos. — `★6.5k` · `JavaScript` · `MIT` · `#claude-code` `#desktop` `#local-first`
 
 ### Workflows, Harnesses & Guides
 
@@ -254,4 +256,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **90** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **91** · Updated: 2026-12-22_
