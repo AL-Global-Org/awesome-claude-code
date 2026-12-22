@@ -1,0 +1,23 @@
+{
+  "name": "MikroTik MCP",
+  "url": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+  "description": "Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "routeros",
+    "mikrotik",
+    "network-automation",
+    "bun"
+  ],
+  "github": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "ali-master",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-22",
+  "stars": 41,
+  "language": "TypeScript"
+}
