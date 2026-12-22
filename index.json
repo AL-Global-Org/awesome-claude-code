@@ -85,8 +85,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 89,
-  "updated_at": "2026-12-21",
+  "entry_count": 90,
+  "updated_at": "2026-12-22",
   "entries": [
     {
       "slug": "rea",
@@ -1918,6 +1918,27 @@
       "stars": 10397,
       "pushed_at": "2026-12-18",
       "language": "TypeScript"
+    },
+    {
+      "slug": "ai-panel",
+      "name": "ai-panel",
+      "url": "https://github.com/ai-dashboad/ai-panel",
+      "description": "MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing.",
+      "category": "plugins-mcp",
+      "tags": [
+        "ai-gateway",
+        "anthropic",
+        "openai",
+        "self-hosted"
+      ],
+      "github": "https://github.com/ai-dashboad/ai-panel",
+      "license": "MIT",
+      "submitted_by": "charliewwdev",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-19",
+      "stars": 60,
+      "language": "Go"
     },
     {
       "slug": "health-vietnam",
